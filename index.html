@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>❄️ Countdown to 2026 Celebration</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ========== COUNTDOWN PAGE ========== -->
+  <div id="countdown-page" class="page active-page">
+    <!-- Snow Container -->
+    <div id="snow-container"></div>
+    
+    <!-- Countdown Control Panel -->
+    <div class="control-panel">
+      <div class="panel-title">
+        <i class="fas fa-clock"></i> 1-Minute Countdown
+      </div>
+      <div class="panel-controls">
+        <button class="panel-btn" id="start-countdown">
+          <i class="fas fa-play"></i> Start
+        </button>
+        <button class="panel-btn" id="pause-countdown">
+          <i class="fas fa-pause"></i> Pause
+        </button>
+        <button class="panel-btn" id="reset-countdown">
+          <i class="fas fa-redo"></i> Reset
+        </button>
+      </div>
+      <div class="panel-stats">
+        <span>Status: <span id="countdown-status">Ready</span></span>
+      </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Header -->
+      <header class="hero-section">
+        <div class="countdown-badge">
+          <i class="fas fa-hourglass-half"></i> FINAL COUNTDOWN
+        </div>
+        <h1 class="main-title">
+          <span class="title-line">⏰</span>
+          <span class="title-highlight">60 Seconds</span>
+          <span class="title-sub">Until 2026 Celebration!</span>
+        </h1>
+        <p class="subtitle">Get ready for the most amazing New Year celebration experience</p>
+        
+        <!-- Countdown Timer -->
+        <div class="countdown-timer-wrapper">
+          <div class="countdown-timer">
+            <div class="timer-digit-group">
+              <div class="timer-digit" id="minute-tens">0</div>
+              <div class="timer-digit" id="minute-ones">1</div>
+            </div>
+            <div class="timer-colon">:</div>
+            <div class="timer-digit-group">
+              <div class="timer-digit" id="second-tens">0</div>
+              <div class="timer-digit" id="second-ones">0</div>
+            </div>
+          </div>
+          <div class="timer-labels">
+            <span>MINUTES</span>
+            <span>SECONDS</span>
+          </div>
+          
+          <div class="progress-container">
+            <div class="progress-bar" id="countdown-progress"></div>
+          </div>
+        </div>
+      </header>
+
+      <!-- 3D Experience Section -->
+      <section class="experience-section">
+        <div class="section-header">
+          <h2><i class="fas fa-cube"></i> Interactive 3D Celebration</h2>
+          <p>Explore the New Year celebration in 3D</p>
+        </div>
+        
+        <div class="spline-container">
+          <div class="spline-wrapper">
+            <!-- Your Spline 3D Model -->
+            <iframe 
+              src="https://my.spline.design/happynewyearmyfriendssnowchristmasxmas-RmLb04W263bxiXoJy2vKwumA/"
+              title="3D New Year Celebration"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Countdown Info -->
+      <section class="info-section">
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-fireworks"></i>
+            </div>
+            <h3>Fireworks Ready</h3>
+            <p>Massive fireworks display will light up the sky</p>
+          </div>
+          
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-music"></i>
+            </div>
+            <h3>Music Loaded</h3>
+            <p>Celebration soundtrack prepared</p>
+          </div>
+          
+          <div class="info-card">
+            <div class="info-icon">
+              <i class="fas fa-gifts"></i>
+            </div>
+            <h3>Effects Prepared</h3>
+            <p>Special animations and effects ready</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="countdown-footer">
+        <p>Waiting for the magical moment when time reaches zero...</p>
+        <div class="hint">
+          <i class="fas fa-lightbulb"></i> The celebration will take over the entire screen!
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ========== CELEBRATION PAGE ========== -->
+  <div id="celebration-page" class="page hidden-page">
+    <!-- Celebration Background Elements -->
+    <div class="celebration-bg">
+      <div class="fireworks-bg"></div>
+      <div class="confetti-bg"></div>
+      <div class="glitter-bg"></div>
+      <div class="spotlight-bg"></div>
+    </div>
+    
+    <!-- Celebration Content -->
+    <div class="celebration-container">
+      <!-- Year Display -->
+      <div class="year-2026-display">
+        <div class="year-digit big-digit" data-digit="2">2</div>
+        <div class="year-digit big-digit" data-digit="0">0</div>
+        <div class="year-digit big-digit" data-digit="2">2</div>
+        <div class="year-digit big-digit" data-digit="6">6</div>
+      </div>
+      
+      <!-- Main Celebration Message -->
+      <div class="celebration-message-main">
+        <h1 class="celebration-title">
+          <span class="celebrate-text">HAPPY</span>
+          <span class="celebrate-text">NEW</span>
+          <span class="celebrate-text">YEAR</span>
+        </h1>
+        <div class="celebration-subtitle">
+          <i class="fas fa-star"></i> Welcome to 2026! <i class="fas fa-star"></i>
+        </div>
+      </div>
+      
+      <!-- Celebration Stats -->
+      <div class="celebration-stats-grid">
+        <div class="celebration-stat">
+          <div class="stat-value" id="fireworks-count">0</div>
+          <div class="stat-label">Fireworks</div>
+        </div>
+        <div class="celebration-stat">
+          <div class="stat-value" id="confetti-count">0</div>
+          <div class="stat-label">Confetti Pieces</div>
+        </div>
+        <div class="celebration-stat">
+          <div class="stat-value" id="celebration-time">00:00</div>
+          <div class="stat-label">Celebration Time</div>
+        </div>
+      </div>
+      
+      <!-- 3D Model in Celebration -->
+      <section class="celebration-3d-section">
+        <div class="section-header">
+          <h2><i class="fas fa-cube"></i> 3D Celebration Continues</h2>
+          <p>Your interactive 3D experience</p>
+        </div>
+        
+        <div class="spline-container celebration-spline">
+          <div class="spline-wrapper">
+            <!-- Your Spline 3D Model -->
+            <iframe 
+              src="https://my.spline.design/happynewyearmyfriendssnowchristmasxmas-RmLb04W263bxiXoJy2vKwumA/"
+              title="3D New Year Celebration"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Interactive Celebration -->
+      <div class="interactive-section">
+        <h2><i class="fas fa-gamepad"></i> Celebration Controls</h2>
+        <div class="interactive-controls">
+          <button class="celebration-action-btn" id="more-fireworks">
+            <i class="fas fa-bomb"></i> Launch Fireworks
+          </button>
+          <button class="celebration-action-btn" id="add-confetti">
+            <i class="fas fa-snowflake"></i> Throw Confetti
+          </button>
+          <button class="celebration-action-btn" id="change-music">
+            <i class="fas fa-music"></i> Change Music
+          </button>
+          <button class="celebration-action-btn" id="dance-effect">
+            <i class="fas fa-user-astronaut"></i> Dance Mode
+          </button>
+        </div>
+      </div>
+      
+      <!-- Reset Celebration -->
+      <div class="reset-section">
+        <button class="reset-btn" id="back-to-countdown">
+          <i class="fas fa-arrow-left"></i> Back to Countdown
+        </button>
+        <button class="reset-btn" id="replay-celebration">
+          <i class="fas fa-sync-alt"></i> Replay Celebration
+        </button>
+      </div>
+    </div>
+    
+    <!-- Celebration Audio -->
+    <audio id="celebration-anthem" loop>
+      <source src="https://assets.mixkit.co/music/preview/mixkit-happy-new-year-983.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="fireworks-sound">
+      <source src="https://assets.mixkit.co/sfx/preview/mixkit-fireworks-show-audio-3102.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="crowd-cheer">
+      <source src="https://assets.mixkit.co/sfx/preview/mixkit-happy-crowd-laugh-464.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="party-horn">
+      <source src="https://assets.mixkit.co/sfx/preview/mixkit-party-horn-sound-2927.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
